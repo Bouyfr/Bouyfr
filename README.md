@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi, I'm Mahmoud Bouyfr 👋
 
-<!--
-**Bouyfr/Bouyfr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Financial Risk Analyst | ALM | Solvency II | Python & Data Analytics
 
-Here are some ideas to get you started:
+I am an engineer in Market Finance and Actuarial Science, with a background in financial risk management, Asset Liability Management (ALM) and Solvency II.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Areas of Interest
+
+Asset Liability Management (ALM)
+
+Market Risk & Solvency II
+
+Liquidity Risk (LCR, NSFR)
+
+Fixed Income & Interest Rate Modelling
+
+Financial Data Analysis and Automation
+
+Technical Skills
+
+Programming: Python
+
+Data Analysis: Pandas, NumPy, Matplotlib
+
+Tools: Excel, Jupyter Notebook, Anaconda
+
+Featured Projects
+
+Coming soon: practical projects in financial modelling, ALM and risk analytics.
+
+Let's Connect
+
+LinkedIn
